@@ -15,3 +15,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Les PDF des articles ne doivent jamais etre servis par une URL publique :
+# ils sont remis par e-mail apres saisie de l adresse (hors depot).
+pdf/
