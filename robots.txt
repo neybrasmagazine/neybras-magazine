@@ -8,7 +8,6 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 User-agent: ChatGPT-User
 Allow: /
@@ -16,7 +15,6 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 User-agent: ClaudeBot
 Allow: /
@@ -24,7 +22,6 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 User-agent: PerplexityBot
 Allow: /
@@ -32,7 +29,6 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 User-agent: Google-Extended
 Allow: /
@@ -40,7 +36,6 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 User-agent: *
 Allow: /
@@ -48,6 +43,5 @@ Disallow: /palette-preview.html
 Disallow: /email-
 Disallow: /composants.html
 Disallow: /_docs/
-Disallow: /pdf/
 
 Sitemap: https://neybras-magazine.com/sitemap.xml
