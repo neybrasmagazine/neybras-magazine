@@ -90,9 +90,13 @@ Volume 001. Les autres blocs (hero, À la Une, analyses, newsletter et bande
 Partenariats) restent clairs.
 
 Exception décidée par la direction le 12 octobre 2026 : la barre défilante des titres du
-Volume 001, placée sous la navigation, reprend la palette sombre des cours du jour de
-/finance. C'est un bandeau d'en-tête, pas un bloc de contenu : le Dossier digital reste le
-seul bloc sombre du corps de page.
+dernier volume paru, placée sous la navigation, reprend la palette sombre des cours du jour
+de /finance. C'est un bandeau d'en-tête, pas un bloc de contenu : le Dossier digital reste le
+seul bloc sombre du corps de page. Depuis le 9 décembre 2026, le bandeau porte les titres du
+Volume 002 (sommaire de /volume-002) ; à chaque nouveau volume, il est remplacé par les titres
+du sommaire du nouveau numéro, et le bouton « Lire la dernière édition » du hero de l'accueil
+pointe vers la page de ce volume. Le bloc Dossier digital de l'accueil reste sur le Volume 001
+tant que la direction n'en a pas décidé autrement.
 
 ---
 
@@ -180,7 +184,7 @@ seul bloc sombre du corps de page.
   note interne). Une correction typographique n'est pas une mise à jour.
 - dateModified ne se modifie jamais sans mise à jour visible.
 - Sur la page du magazine, seule la période de parution est affichée
-  (« Volume 001 · Septembre 2026 »).
+  (« Volume 001 · Septembre 2026 », « Volume 002 · Décembre 2026 »).
 - Exception décidée par la direction le 12 octobre 2026 : la date du jour
   s'affiche en haut à gauche du bandeau de toutes les pages (assets/site-date.js,
   calculée à l'affichage, fuseau Africa/Casablanca). Ce n'est pas une date de
