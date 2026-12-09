@@ -103,6 +103,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 <link rel="stylesheet" href="assets/article.css"/>
+<link rel="stylesheet" href="assets/pdf-envoi.css"/>
 <style>
 :root{--bn:#0E3D52;--bn2:#0a3044;--or:#B8965A;--or-lt:#CCA96E;--or-bg:rgba(184,150,90,.08);--or-bd:rgba(184,150,90,.22);--page:#fafafa;--blanc:#ffffff;--gris1:#1a1a1a;--gris2:#2d2d2d;--gris3:#555555;--gris4:#888888;--gris5:#bbbbbb;--brd:#e4e4e4;--brd2:#f0f0f0;--cg:'Cormorant Garamond','Georgia',serif;--pd:'Playfair Display','Georgia',serif;--it:'Inter','Helvetica Neue',sans-serif;--tr:all .22s ease;--sh:0 1px 12px rgba(0,0,0,.07);}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -277,7 +278,7 @@ ul{list-style:none;}
 <div class="art-layout">
 
   <!-- ── ARTICLE ── -->
-  <article class="art-col" itemscope itemtype="https://schema.org/Article">
+  <article class="art-col" data-pdf-id="article-tribune-diarra-garanties-zone-ohada" itemscope itemtype="https://schema.org/Article">
     <meta itemprop="headline" content="Garanties en zone OHADA : ce qu’elles sécurisent vraiment, et ce qu’elles laissent à découvert"/>
     <meta itemprop="datePublished" content="2026-12-09"/>
     <meta itemprop="author" content="Adama Mary Diarra"/>
@@ -525,5 +526,6 @@ const st = document.getElementById('scrollTop');
 window.addEventListener('scroll', () => st.classList.toggle('vis', window.scrollY > 400));
 st.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 </script>
+<script src="assets/pdf-envoi.js" defer></script>
 </body>
 </html>
