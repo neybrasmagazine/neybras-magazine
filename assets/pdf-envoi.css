@@ -1,0 +1,32 @@
+/* ============================================================
+   Neybras Magazine — Bloc « Recevez l'analyse complète en PDF »
+   Injecté par assets/pdf-envoi.js sous le texte d'un article portant
+   data-pdf-id. Aucune couleur ni police ajoutée : variables du site
+   uniquement (--bn, --bn2, --or, --blanc, --brd, --gris3, --gris4,
+   --pd, --it).
+   ============================================================ */
+
+.pdf-env{margin:40px 0;padding:28px 32px;background:var(--blanc);border:1px solid var(--brd);border-top:2px solid var(--bn);border-left:3px solid var(--or)}
+.pdf-env__t{font-family:var(--pd);font-size:20px;font-weight:700;line-height:1.3;color:var(--bn);margin:0 0 8px}
+.pdf-env__i{font-family:var(--it);font-size:14px;line-height:1.6;color:var(--gris4);margin:0 0 18px}
+.pdf-env__form{display:flex;flex-direction:column;gap:14px;max-width:520px}
+.pdf-env__lab{display:block;font-family:var(--it);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--bn);margin-bottom:6px}
+.pdf-env__input{width:100%;font-family:var(--it);font-size:15px;color:var(--bn);background:var(--blanc);border:1px solid var(--bn);border-radius:2px;padding:12px 14px}
+.pdf-env__input:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.pdf-env__input[aria-invalid="true"]{border-width:2px}
+.pdf-env__piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pdf-env__case{display:flex;align-items:flex-start;gap:10px;font-family:var(--it);font-size:13.5px;line-height:1.5;color:var(--gris4);cursor:pointer}
+.pdf-env__case input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--bn)}
+.pdf-env__case input:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.pdf-env__btn{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font-family:var(--it);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blanc);background:var(--bn);border:0;border-radius:2px;padding:14px 24px;cursor:pointer;transition:var(--tr)}
+.pdf-env__btn:hover{background:var(--bn2)}
+.pdf-env__btn:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.pdf-env__btn[disabled]{opacity:.6;cursor:progress}
+.pdf-env__msg{margin:0;font-family:var(--it);font-size:13.5px;line-height:1.5;color:var(--bn);min-height:1.5em}
+.pdf-env__msg--ok{padding-left:10px;border-left:3px solid var(--or)}
+.pdf-env__msg--err{padding-left:10px;border-left:3px solid var(--bn);font-weight:600}
+
+@media(max-width:600px){
+  .pdf-env{padding:22px 20px}
+  .pdf-env__btn{align-self:stretch;justify-content:center}
+}
