@@ -186,6 +186,15 @@ ul{list-style:none;}
 @media(max-width:1100px){.sec-featured{grid-template-columns:1fr;}.sf-img img{height:260px;}.sec-layout{grid-template-columns:1fr;}.sec-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;}.pays-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:768px){.art-grid{grid-template-columns:1fr;}.sec-header{flex-direction:column;align-items:flex-start;gap:20px;}.sec-aside{grid-template-columns:1fr;}.nl-form{flex-direction:column;}.nl-form input{border-right:1px solid var(--brd);border-radius:1px;margin-bottom:8px;}.nl-form button{border-radius:1px;}}
 @media(max-width:520px){.container{padding:0 18px;}.pays-grid{grid-template-columns:1fr 1fr;}}
+.wg { background: var(--blanc); border: 1px solid var(--brd); padding: 22px; }
+.expert-list { display: flex; flex-direction: column; gap: 14px; }
+.exp-item { display: flex; align-items: flex-start; gap: 11px; }
+.exp-av { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--or-bd); flex-shrink: 0; }
+.exp-name { font-family: var(--pd); font-size: 13px; font-weight: 700; color: var(--bn); line-height: 1.2; }
+.exp-role { font-family: var(--it); font-size: 10.5px; color: var(--gris4); margin-top: 2px; }
+.exp-arts { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.exp-arts a { font-family: var(--it); font-size: 11px; line-height: 1.35; color: var(--gris3); }
+.exp-arts a:hover { color: var(--or); }
 </style>
 <!-- Google Analytics GA4 -->
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
@@ -394,6 +403,44 @@ ul{list-style:none;}
   </main>
 
   <aside class="sec-aside" aria-label="Contenu complémentaire">
+
+    <div class="wg">
+      <div class="wt">Nos experts</div>
+      <div class="expert-list">
+        <div class="exp-item">
+          <img src="images/mamadou-ismaila-konate-avocat-arbitre.jpg" alt="Me Mamadou Ismaïla Konaté" class="exp-av" loading="lazy" width="400" height="400"/>
+          <div>
+            <div class="exp-name">Me Mamadou Ismaïla KONATÉ</div>
+            <div class="exp-role">Avocat aux barreaux du Mali et de Paris, arbitre international, ancien garde des Sceaux, ministre de la Justice de la République du Mali</div>
+            <ul class="exp-arts"><li><a href="article-tribune-konate-juge-investisseur">Le juge et l’investisseur. La confiance se joue aussi au tribunal</a></li><li><a href="article-tribune-konate-maroc-afrique-droit-circule">Maroc–Afrique : l'argent voyage vite, le droit doit le rattraper</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/bakary-drame-avocat-barreau-paris.webp" alt="Me Bakary Dramé" class="exp-av" loading="lazy" width="160" height="160"/>
+          <div>
+            <div class="exp-name">Me Bakary DRAMÉ</div>
+            <div class="exp-role">Avocat au Barreau de Paris, Founding Partner de Demo Horizon LF</div>
+            <ul class="exp-arts"><li><a href="article-entretien-drame-contenu-local-investir-afrique">Investir en Afrique : structurer son implantation face aux exigences de contenu local et de partenariat</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/abdelhak-agourram-consultant-senior.webp" alt="Dr Abdelhak Agourram" class="exp-av" loading="lazy" width="320" height="320"/>
+          <div>
+            <div class="exp-name">Dr Abdelhak AGOURRAM</div>
+            <div class="exp-role">Consultant senior en stratégie et développement international (Afrique/MENA)</div>
+            <ul class="exp-arts"><li><a href="article-tribune-agourram-harmoniser-pratiques-ohada">Harmoniser les pratiques : le prochain chantier de l’OHADA</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/youssra-abriti-chargee-cooperation.jpg" alt="Youssra Abriti" class="exp-av" loading="lazy" width="400" height="400"/>
+          <div>
+            <div class="exp-name">Youssra ABRITI</div>
+            <div class="exp-role">Chargée de coopération internationale</div>
+            <ul class="exp-arts"><li><a href="article-tribune-abriti-cooperation-eau-partenaires-africains">Coopérer sur l’eau avec des partenaires africains : comment se monte un projet et dans quel cadre juridique ?</a></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="nl-w-aside">
       <div class="wt">Newsletter Afrique</div>

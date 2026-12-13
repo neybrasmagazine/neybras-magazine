@@ -169,6 +169,15 @@ ul{list-style:none;}
 @media(max-width:1100px){.sec-layout{grid-template-columns:1fr;}.sec-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;}.stats-inner{flex-wrap:wrap;}.stat-item{flex:1 1 calc(50% - 16px);}}
 @media(max-width:768px){.art-grid{grid-template-columns:1fr;}.sec-header{flex-direction:column;align-items:flex-start;gap:20px;}.sec-aside{grid-template-columns:1fr;}.nl-form{flex-direction:column;}.nl-form input{border-right:1px solid var(--brd);border-radius:1px;margin-bottom:8px;}.nl-form button{border-radius:1px;}}
 @media(max-width:520px){.container{padding:0 18px;}}
+.wg { background: var(--blanc); border: 1px solid var(--brd); padding: 22px; }
+.expert-list { display: flex; flex-direction: column; gap: 14px; }
+.exp-item { display: flex; align-items: flex-start; gap: 11px; }
+.exp-av { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--or-bd); flex-shrink: 0; }
+.exp-name { font-family: var(--pd); font-size: 13px; font-weight: 700; color: var(--bn); line-height: 1.2; }
+.exp-role { font-family: var(--it); font-size: 10.5px; color: var(--gris4); margin-top: 2px; }
+.exp-arts { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.exp-arts a { font-family: var(--it); font-size: 11px; line-height: 1.35; color: var(--gris3); }
+.exp-arts a:hover { color: var(--or); }
 </style>
 <!-- Google Analytics GA4 -->
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
@@ -353,6 +362,43 @@ ul{list-style:none;}
         <div class="inst-item"><div class="inst-name">CCJA (OHADA)</div><div class="inst-desc">Cour Commune de Justice et d'Arbitrage — 17 États membres africains</div></div>
         <div class="inst-item"><div class="inst-name">TAS Lausanne</div><div class="inst-desc">Tribunal Arbitral du Sport — litige sportif international</div></div>
         <div class="inst-item"><div class="inst-name">CAMEC Casablanca</div><div class="inst-desc">Centre marocain d'arbitrage commercial</div></div>
+      </div>
+    </div>
+
+    <div class="wg">
+      <div class="wt">Nos experts</div>
+      <div class="expert-list">
+        <div class="exp-item">
+          <img src="images/soufiane-elahmadi-arbitre.webp" alt="Soufiane Elahmadi" class="exp-av" loading="lazy" width="160" height="160"/>
+          <div>
+            <div class="exp-name">Soufiane ELAHMADI</div>
+            <div class="exp-role">Arbitre inscrit sur la liste des arbitres auprès du ministère de la Justice (Maroc), YSIAC Council Member – EMEA</div>
+            <ul class="exp-arts"><li><a href="article-tribune-elahmadi-execution-sentences-arbitrales-ohada">OHADA, l’exécution des sentences arbitrales au cœur de l’efficacité de l’arbitrage en Afrique</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-name">Me Nouni BRAHIM</div>
+            <div class="exp-role">Avocat en Algérie · Cabinet Maître Nouni</div>
+            <ul class="exp-arts"><li><a href="article-exequatur-sentences-arbitrales-algerie">Exécution en Algérie des sentences arbitrales étrangères</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/amine-lahlou.jpg" alt="Me Amine Lahlou" class="exp-av" loading="lazy" width="510" height="630"/>
+          <div>
+            <div class="exp-name">Me Amine LAHLOU</div>
+            <div class="exp-role">Avocat au Barreau de Casablanca · Droit du Sport &amp; Arbitrage International</div>
+            <ul class="exp-arts"><li><a href="article-contentieux-sportif-cjue-tas-maroc">Droit du sport : le contentieux sort du vestiaire</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/driss-el-harti-avocat-tanger.jpg" alt="Me Driss El Harti" class="exp-av" loading="lazy" width="1474" height="1474"/>
+          <div>
+            <div class="exp-name">Me Driss EL HARTI</div>
+            <div class="exp-role">Avocat au Barreau de Tanger · Spécialiste en arbitrage international</div>
+            <ul class="exp-arts"><li><a href="arbitrer-avant-de-construire">Arbitrer avant de construire</a></li></ul>
+          </div>
+        </div>
       </div>
     </div>
 
