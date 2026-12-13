@@ -175,6 +175,15 @@ ul{list-style:none;}
 @media(max-width:1100px){.sec-layout{grid-template-columns:1fr;}.sec-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;}.sub-grid{grid-template-columns:1fr;}}
 @media(max-width:768px){.art-grid{grid-template-columns:1fr;}.sec-header{flex-direction:column;align-items:flex-start;gap:20px;}.sec-aside{grid-template-columns:1fr;}.nl-form{flex-direction:column;}.nl-form input{border-right:1px solid var(--brd);border-radius:1px;margin-bottom:8px;}.nl-form button{border-radius:1px;}}
 @media(max-width:520px){.container{padding:0 18px;}}
+.wg { background: var(--blanc); border: 1px solid var(--brd); padding: 22px; }
+.expert-list { display: flex; flex-direction: column; gap: 14px; }
+.exp-item { display: flex; align-items: flex-start; gap: 11px; }
+.exp-av { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--or-bd); flex-shrink: 0; }
+.exp-name { font-family: var(--pd); font-size: 13px; font-weight: 700; color: var(--bn); line-height: 1.2; }
+.exp-role { font-family: var(--it); font-size: 10.5px; color: var(--gris4); margin-top: 2px; }
+.exp-arts { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.exp-arts a { font-family: var(--it); font-size: 11px; line-height: 1.35; color: var(--gris3); }
+.exp-arts a:hover { color: var(--or); }
 </style>
 <!-- Google Analytics GA4 -->
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
@@ -335,6 +344,28 @@ ul{list-style:none;}
       <div class="cdm-title">Coup d'envoi estimé : 11 juin 2030</div>
     </div>
 
+
+    <div class="wg">
+      <div class="wt">Nos experts</div>
+      <div class="expert-list">
+        <div class="exp-item">
+          <img src="images/amine-lahlou.jpg" alt="Me Amine Lahlou" class="exp-av" loading="lazy" width="510" height="630"/>
+          <div>
+            <div class="exp-name">Me Amine LAHLOU</div>
+            <div class="exp-role">Avocat au Barreau de Casablanca · Droit du Sport &amp; Arbitrage International</div>
+            <ul class="exp-arts"><li><a href="le-verrou-n-etait-pas-sportif">Le verrou n’était pas sportif</a></li><li><a href="article-contentieux-sportif-cjue-tas-maroc">Droit du sport : le contentieux sort du vestiaire</a></li></ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <img src="images/ismail-bassy.jpg" alt="Ismail Bassy" class="exp-av" style="object-position:center top;" loading="lazy" width="510" height="630"/>
+          <div>
+            <div class="exp-name">Ismail BASSY</div>
+            <div class="exp-role">Finance &amp; Sport business</div>
+            <ul class="exp-arts"><li><a href="raja-sa-ismail-bassy-societe-sportive">Raja S.A : « Chaque décision sportive doit désormais être analysée également sous l'angle de son impact financier »</a></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="nl-w-aside">
       <div class="wt">Newsletter Sport Business</div>
