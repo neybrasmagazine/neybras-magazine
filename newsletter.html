@@ -305,6 +305,7 @@ document.getElementById('nl-form').addEventListener('submit', async function(e) 
     });
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.ok) {
+      if (typeof gtag === 'function') { gtag('event', 'newsletter_signup', { form_name: 'newsletter' }); gtag('event', 'generate_lead', { form_id: 'newsletter' }); }
       document.querySelector('.card').innerHTML =
         '<div class="pre">Confirmation</div>' +
         '<h1>Merci pour<br/><em>votre inscription !</em></h1>' +
