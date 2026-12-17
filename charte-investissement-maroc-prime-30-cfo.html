@@ -12,8 +12,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 
 <!-- ═══ SEO PRIMAIRE ═══ -->
-<title>Charte de l'investissement Maroc : pourquoi vos primes de 30 % tombent souvent à 18 % | Neybras Magazine</title>
-<meta name="description" content="Loi-cadre 03-22, décret 2-23-1, prime à l'investissement : décryptage financier pour DAF et directeurs financiers sur le véritable montant des aides publiques au Maroc."/>
+<title>Charte de l'investissement : la prime de 30 % tombe à 18 %</title>
+<meta name="description" content="Charte de l'investissement au Maroc : pourquoi une usine de 100 MDH n'obtient que 18 % de prime au lieu de 30 %. Le décryptage pour les DAF."/>
 <meta name="author" content="La Rédaction Neybras"/>
 <meta name="keywords" content="Charte des investissements Maroc, loi-cadre 03-22, prime à l'investissement, décret 2-23-1, directeur financier (DAF/CFO), IFRS IAS 20, investissement primable"/>
 <meta name="robots" content="index,follow"/>
@@ -21,8 +21,8 @@
 <!-- ═══ OPEN GRAPH ═══ -->
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="Neybras Magazine"/>
-<meta property="og:title" content="Charte de l'investissement au Maroc : quand les « 30 % » d'aide publique deviennent 18 %"/>
-<meta property="og:description" content="Loi-cadre 03-22, décret 2-23-1, prime à l'investissement : décryptage financier pour DAF et directeurs financiers sur le véritable montant des aides publiques au Maroc."/>
+<meta property="og:title" content="Charte de l'investissement : la prime de 30 % tombe à 18 %"/>
+<meta property="og:description" content="Charte de l'investissement au Maroc : pourquoi une usine de 100 MDH n'obtient que 18 % de prime au lieu de 30 %. Le décryptage pour les DAF."/>
 <meta property="og:url" content="https://neybras-magazine.com/charte-investissement-maroc-prime-30-cfo"/>
 <meta property="og:image" content="https://neybras-magazine.com/images/charte-investissement-maroc.webp"/>
 <meta property="og:image:alt" content="Charte de l'investissement au Maroc"/>
@@ -38,8 +38,8 @@
 
 <!-- ═══ TWITTER CARD ═══ -->
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Charte de l'investissement au Maroc : quand les « 30 % » d'aide publique deviennent 18 %"/>
-<meta name="twitter:description" content="Loi-cadre 03-22, décret 2-23-1, prime à l'investissement : décryptage financier pour DAF et directeurs financiers sur le véritable montant des aides publiques au Maroc."/>
+<meta name="twitter:title" content="Charte de l'investissement : la prime de 30 % tombe à 18 %"/>
+<meta name="twitter:description" content="Charte de l'investissement au Maroc : pourquoi une usine de 100 MDH n'obtient que 18 % de prime au lieu de 30 %. Le décryptage pour les DAF."/>
 <meta name="twitter:image" content="https://neybras-magazine.com/images/charte-investissement-maroc.webp"/>
 
 <link rel="canonical" href="https://neybras-magazine.com/charte-investissement-maroc-prime-30-cfo"/>
@@ -85,6 +85,31 @@
         "@type": "WebPage",
         "@id": "https://neybras-magazine.com/charte-investissement-maroc-prime-30-cfo"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le plafond des primes de la Charte de l'investissement ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Les primes sont cumulables dans la limite de 30 % de l'investissement primable." }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi une prime de 30 % peut-elle tomber à 18 % ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Dans la simulation de Neybras pour une usine de 100 MDH et 60 emplois stables, le taux théorique n'atteint que 18 %. L'assiette de calcul n'est pas le CAPEX total, et le ratio d'emplois joue sur l'accès à certaines primes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles conditions pour le dispositif principal ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il faut au moins 150 emplois, ou au moins 50 MDH d'investissement avec au moins 50 emplois." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel dispositif pour les TPME ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Il vise les projets de 1 MDH à moins de 50 MDH, avec une contribution propre minimale de 10 %." }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -257,6 +282,19 @@ ul{list-style:none;}
 .question-fin{font-family:var(--pd);font-size:22px;font-weight:700;color:var(--bn);text-align:center;line-height:1.4;margin:44px 0 0;}
 .am-initials{width:32px;height:32px;border-radius:50%;background:var(--bn);color:var(--or);display:inline-flex;align-items:center;justify-content:center;font-family:var(--pd);font-size:12px;font-weight:700;}
 .art-image-typo{width:100%;aspect-ratio:1200/630;object-fit:cover;background:#0E3D52;}
+/* FAQ en accordéon (même rendu que /faq) */
+.faq-list{border-top:1px solid var(--brd);margin:24px 0 36px;}
+.faq-item{border-bottom:1px solid var(--brd);}
+.faq-item summary{list-style:none;cursor:pointer;padding:18px 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:'+';font-family:var(--it);font-weight:400;font-size:18px;color:var(--gris5);flex-shrink:0;transition:var(--tr);}
+.faq-item[open] summary::after{content:'\2212';color:var(--or);}
+.faq-item summary:focus-visible{outline:2px solid var(--or);outline-offset:2px;}
+.art-text .faq-item h3{margin:0;font-family:var(--it);font-weight:600;font-size:15px;line-height:1.5;color:var(--gris1);}
+.faq-item[open] h3{color:var(--bn);}
+.faq-a{padding:0 28px 8px 4px;}
+.faq-a p{margin-bottom:20px;}
+@media(max-width:600px){.art-text .faq-item h3{font-size:14px;}.faq-a{padding-right:0;}}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
@@ -557,6 +595,15 @@ ul{list-style:none;}
       <p class="question-fin">Et dans vos comités, la prime est-elle modélisée comme un flux conditionnel ou comme un acquis ?</p>
 
       <p class="avert-court" id="avertissement" style="margin-top:36px;"><em>Avertissement : les chiffres et taux présentés dans cette tribune sont illustratifs et ne constituent ni un conseil, ni une garantie de traitement réglementaire. Toute décision d'investissement doit s'appuyer sur les textes en vigueur et une instruction au cas par cas.</em></p>
+
+      <h2 id="faq">Questions fréquentes</h2>
+
+      <div class="faq-list">
+        <details class="faq-item"><summary><h3>Quel est le plafond des primes de la Charte de l'investissement ?</h3></summary><div class="faq-a"><p>Les primes sont cumulables dans la limite de 30 % de l'investissement primable.</p></div></details>
+        <details class="faq-item"><summary><h3>Pourquoi une prime de 30 % peut-elle tomber à 18 % ?</h3></summary><div class="faq-a"><p>Dans la simulation de Neybras pour une usine de 100 MDH et 60 emplois stables, le taux théorique n'atteint que 18 %. L'assiette de calcul n'est pas le CAPEX total, et le ratio d'emplois joue sur l'accès à certaines primes.</p></div></details>
+        <details class="faq-item"><summary><h3>Quelles conditions pour le dispositif principal ?</h3></summary><div class="faq-a"><p>Il faut au moins 150 emplois, ou au moins 50 MDH d'investissement avec au moins 50 emplois.</p></div></details>
+        <details class="faq-item"><summary><h3>Quel dispositif pour les TPME ?</h3></summary><div class="faq-a"><p>Il vise les projets de 1 MDH à moins de 50 MDH, avec une contribution propre minimale de 10 %.</p></div></details>
+      </div>
 
       <div class="cta-box">
         <h3>📩 Recevez les décryptages juridiques et financiers de Neybras Magazine</h3>
