@@ -475,7 +475,7 @@ ul{list-style:none}
         var res=await fetch(FS,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'Nouvelle inscription — Newsletter Neybras Magazine (page Volume 002)'})});
         var data=await res.json().catch(function(){return{};});
         if(res.ok&&data.ok){
-          if(typeof gtag==='function')gtag('event','newsletter_signup',{form_name:'volume-002'});
+          if(typeof gtag==='function')gtag('event','newsletter_signup',{form_name:'volume-002'});if(typeof gtag==='function')gtag('event','generate_lead',{form_id:'volume-002'});
           form.innerHTML='<p style="color:var(--nbr-or-fonce);font-size:14px;padding:6px 0">✓ Merci ! Vérifiez votre boîte mail.</p>';
         }else{
           if(btn){btn.textContent="S'inscrire à la liste";btn.disabled=false;}
