@@ -92,7 +92,16 @@
 /* Fond clair agrandi : promesse, sous-titre, deux CTA hiérarchisés, preuve de crédibilité. */
 
 .u-sig { background: var(--nbr-papier); border-bottom: var(--filet); padding: var(--e-6) 0 var(--e-4); }
-.u-sig__in { max-width: 52rem; }
+.u-sig__in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--e-7); align-items: center; }
+.u-couv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e-5); align-items: start; }
+.u-couv__item { margin: 0; min-width: 0; }
+.u-couv__item img { display: block; width: 100%; height: auto; box-shadow: var(--ombre-carte); }
+.u-couv__item--001 { padding-top: var(--e-5); }
+.u-couv__item--001 > a { display: block; transform: rotate(-3deg); }
+.u-couv__item--002 > a { display: block; transform: rotate(3deg); }
+.u-couv figcaption { margin-top: var(--e-4); font-size: var(--t-xs); line-height: 1.5; text-align: center; }
+.u-couv figcaption a { color: var(--nbr-bleu); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1000px) { .u-sig__in { grid-template-columns: 1fr; } .u-couv { max-width: 30rem; } }
 .u-sig h1 {
   font-family: var(--nbr-titre);
   font-weight: var(--poids-gras);
