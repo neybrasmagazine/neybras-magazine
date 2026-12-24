@@ -192,7 +192,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -355,6 +355,17 @@ ul{list-style:none;}
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
 
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/driss-el-harti-portrait.webp" alt="Me Driss El Harti, Avocat au Barreau de Tanger · Spécialiste en arbitrage international" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Me Driss El Harti</div>
+          <div class="auth-role">Avocat au Barreau de Tanger · Spécialiste en arbitrage international</div>
+        </div>
+      </div>
+
+
       <p>Le Maroc s'est doté depuis 2014 d'un cadre légal complet pour la commande publique de long terme. La loi n° 86-12 relative aux contrats de partenariat public-privé, complétée en 2020 par la loi n° 46-18, encadre aujourd'hui le financement d'une part croissante des infrastructures du Royaume.</p>
 
       <p>À l'approche de 2030, ce cadre est mis à l'épreuve à une échelle inédite. Stades, transport, hébergement, équipements associés : les montages réunissent des majors du bâtiment, des concessionnaires, des prêteurs internationaux et des collectivités territoriales, pour des durées bien supérieures à la vie des équipes qui les négocient.</p>
@@ -409,16 +420,6 @@ ul{list-style:none;}
       <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://neybras-magazine.com/arbitrer-avant-de-construire" target="_blank" rel="noopener" class="sh-a sh-li"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
       <a href="https://twitter.com/intent/tweet?url=https://neybras-magazine.com/arbitrer-avant-de-construire&text=Arbitrer%20avant%20de%20construire" target="_blank" rel="noopener" class="sh-a sh-tw"><i class="fab fa-x-twitter"></i> X</a>
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
-    </div>
-
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/driss-el-harti-portrait.webp" alt="Me Driss El Harti, Avocat au Barreau de Tanger · Spécialiste en arbitrage international" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Me Driss El Harti</div>
-        <div class="auth-role">Avocat au Barreau de Tanger · Spécialiste en arbitrage international</div>
-      </div>
     </div>
 
   </article>

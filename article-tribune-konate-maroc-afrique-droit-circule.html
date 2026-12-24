@@ -193,7 +193,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -307,6 +307,18 @@ ul{list-style:none;}
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
 
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/mamadou-ismaila-konate-portrait.webp" alt="Me Mamadou Ismaïla Konaté, Avocat à la Cour, inscrit aux barreaux du Mali et de Paris, et arbitre international" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Me Mamadou Ismaïla Konaté</div>
+          <div class="auth-role">Avocat à la Cour, inscrit aux barreaux du Mali et de Paris, et arbitre international</div>
+          <div class="auth-bio">Membre de la Cour d'Arbitrage de Casablanca depuis sa création. Ancien Garde des Sceaux, ministre de la Justice de la République du Mali. Initiateur et intervenant à la formation « Maîtrisez l'IA — Transformer votre pratique du droit ».</div>
+        </div>
+      </div>
+
+
       <p class="chapeau">Banques, télécommunications, assurances, industrie, services : les entreprises marocaines ont étendu leur présence en Afrique subsaharienne, et les relations économiques avec plusieurs États africains se sont considérablement densifiées. Depuis 2016, le Royaume est le premier investisseur intra-africain, selon le rapport « Perspectives économiques en Afrique » de la Banque africaine de développement, de l'OCDE et du PNUD, et plus de quatre cents accords bilatéraux ont été signés en une décennie avec plus de quarante pays africains, selon le Conseil Économique, Social et Environnemental du Maroc. Cette dynamique est connue, documentée. Ce qui l'est moins, c'est le décalage entre la circulation désormais rapide des investissements et celle, souvent plus laborieuse, des actes juridiques, des décisions de justice et des mécanismes de règlement des différends — alors que c'est précisément là que se joue une part essentielle de la sécurité juridique des relations économiques.</p>
       <p>Le Maroc a demandé son adhésion à la CEDEAO en 2017, avec un accord de principe obtenu quatre mois plus tard, sans que ce processus ait, à ce jour, abouti à une adhésion effective. Avec l'OHADA, la démarche emprunte plutôt la voie du dialogue : le 12 mai 2026 à Marrakech, le Secrétaire permanent de l'OHADA, le Professeur Mayatta Ndiaye Mbaye, et le ministre marocain de la Justice, Abdellatif Ouahbi, ont réaffirmé leur volonté de coopérer en droit des affaires, sans qu'aucune candidature d'adhésion n'ait été déposée.</p>
       <div class="pull-quote">
@@ -335,17 +347,6 @@ ul{list-style:none;}
       <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://neybras-magazine.com/article-tribune-konate-maroc-afrique-droit-circule" target="_blank" rel="noopener" class="sh-a sh-li"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
       <a href="https://twitter.com/intent/tweet?url=https://neybras-magazine.com/article-tribune-konate-maroc-afrique-droit-circule&text=Maroc%E2%80%93Afrique+%3A+l%27argent+voyage+vite%2C+le+droit+doit+le+rattraper" target="_blank" rel="noopener" class="sh-a sh-tw"><i class="fab fa-x-twitter"></i> Twitter</a>
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
-    </div>
-
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/mamadou-ismaila-konate-portrait.webp" alt="Me Mamadou Ismaïla Konaté, Avocat à la Cour, inscrit aux barreaux du Mali et de Paris, et arbitre international" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Me Mamadou Ismaïla Konaté</div>
-        <div class="auth-role">Avocat à la Cour, inscrit aux barreaux du Mali et de Paris, et arbitre international</div>
-        <div class="auth-bio">Membre de la Cour d'Arbitrage de Casablanca depuis sa création. Ancien Garde des Sceaux, ministre de la Justice de la République du Mali. Initiateur et intervenant à la formation « Maîtrisez l'IA — Transformer votre pratique du droit ».</div>
-      </div>
     </div>
 
   </article>

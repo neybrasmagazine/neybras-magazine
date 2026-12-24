@@ -181,7 +181,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -292,6 +292,23 @@ ul{list-style:none;}
     </div>
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
+
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/abdelhak-agourram-portrait.webp" alt="Dr Abdelhak Agourram, consultant senior en stratégie et développement international (Afrique/MENA)" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Dr Abdelhak AGOURRAM</div>
+          <div class="auth-role">Consultant senior en stratégie et développement international (Afrique/MENA)</div>
+        </div>
+        <div class="auth-bio">
+          <p>Dr Abdelhak AGOURRAM est consultant senior en stratégie et développement international (Afrique/MENA), avec plus de vingt-cinq ans de terrain entre le Maroc, le Sénégal et l’Afrique de l’Ouest.</p>
+          <p>Il conduit, sur instructions de la Direction générale de l’ERSUMA, le déploiement du Programme de Chaires OHADA dans le Maghreb. Conférencier à la Pan-African Project Management Conference (PMC 2026, Yaoundé, novembre 2026), il y représente le Maroc et y développe les conditions d’un financement efficient des infrastructures par le canal du partenariat public-privé en Afrique.</p>
+          <p>Expert des montages PPP et du financement d’infrastructure, il est formé à l’arbitrage. Sa formation associe notamment le World Bank Group (PPP), les Universités de Londres et de Genève, et les certifications en intelligence artificielle (Google, AWS, Vanderbilt).</p>
+          <p>Auteur de « <em>Decentralisation and Infrastructure Financing in Africa</em> » (2024) et d’une étude sur les relations maroco-africaines (2022), il publie en fin 2026 deux ouvrages : <em>AMERI : Africa Market Entry Readiness Index</em> et <em>Sénégal 2050 : Building West Africa’s Industrial Gateway</em>. Il signe dans Neybras Magazine une chronique sur le droit OHADA vu du terrain.</p>
+        </div>
+      </div>
+
       <p>J’ai vu une clause de répartition des risques, rédigée à la perfection, conforme aux standards internationaux, saluée par les conseils des deux parties, faire échouer le closing d’un financement d’infrastructure en Afrique de l’Ouest. Le comité de crédit ne l’a pas contestée. Il ne l’a tout simplement pas comprise assez vite pour la signer. Et dans le financement, ce qui n’est pas compris assez vite n’est pas signé.</p>
       <p>Deux ans plus tôt, dans le même pays, sur un projet comparable, une clause imparfaite, négociée à la table, moulée dans les allers-retours, loin des modèles, avait permis de lever les fonds. Elle était moins belle. Elle était nôtre : les banquiers l’avaient écrite avec nous, et ce qu’on écrit ensemble, on le signe.</p>
       <p>Même droit. Même zone. Même corpus. L’écart ne se jouait pas dans le texte. Il se jouait entre le texte et la négociation. Dans cet espace que les manuels ne décrivent pas et que seuls les praticiens habitent. Cet article est écrit depuis cet écart. Il pose une question simple, et je la pose au nom de vingt-cinq ans de terrain : l’OHADA a harmonisé le droit des affaires de dix-sept États. Qui harmonise les pratiques ?</p>
@@ -358,21 +375,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/abdelhak-agourram-portrait.webp" alt="Dr Abdelhak Agourram, consultant senior en stratégie et développement international (Afrique/MENA)" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Dr Abdelhak AGOURRAM</div>
-        <div class="auth-role">Consultant senior en stratégie et développement international (Afrique/MENA)</div>
-      </div>
-      <div class="auth-bio">
-        <p>Dr Abdelhak AGOURRAM est consultant senior en stratégie et développement international (Afrique/MENA), avec plus de vingt-cinq ans de terrain entre le Maroc, le Sénégal et l’Afrique de l’Ouest.</p>
-        <p>Il conduit, sur instructions de la Direction générale de l’ERSUMA, le déploiement du Programme de Chaires OHADA dans le Maghreb. Conférencier à la Pan-African Project Management Conference (PMC 2026, Yaoundé, novembre 2026), il y représente le Maroc et y développe les conditions d’un financement efficient des infrastructures par le canal du partenariat public-privé en Afrique.</p>
-        <p>Expert des montages PPP et du financement d’infrastructure, il est formé à l’arbitrage. Sa formation associe notamment le World Bank Group (PPP), les Universités de Londres et de Genève, et les certifications en intelligence artificielle (Google, AWS, Vanderbilt).</p>
-        <p>Auteur de « <em>Decentralisation and Infrastructure Financing in Africa</em> » (2024) et d’une étude sur les relations maroco-africaines (2022), il publie en fin 2026 deux ouvrages : <em>AMERI : Africa Market Entry Readiness Index</em> et <em>Sénégal 2050 : Building West Africa’s Industrial Gateway</em>. Il signe dans Neybras Magazine une chronique sur le droit OHADA vu du terrain.</p>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->

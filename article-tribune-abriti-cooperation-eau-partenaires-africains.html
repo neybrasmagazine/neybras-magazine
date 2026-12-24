@@ -180,7 +180,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -291,6 +291,17 @@ ul{list-style:none;}
     </div>
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
+
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/youssra-abriti-portrait.webp" alt="Youssra Abriti, chargée de coopération internationale" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Youssra ABRITI</div>
+          <div class="auth-role">Chargée de coopération internationale</div>
+        </div>
+      </div>
+
       <p>La coopération sur l’eau entre le Maroc et ses partenaires africains ne se limite pas à l’échange d’expertise ou au transfert de savoir-faire. Elle peut conduire à des projets concrets : barrages, réseaux d’alimentation en eau potable, infrastructures d’irrigation, stations de dessalement, assainissement ou réutilisation des eaux usées. Mais entre l’expression d’un besoin par un partenaire africain et la mise en service d’une infrastructure, plusieurs étapes doivent être franchies : définir le projet, mobiliser les compétences et les financements nécessaires, répartir les responsabilités et sécuriser juridiquement les engagements.</p>
       <p>La question est donc moins de savoir comment financer une infrastructure hydraulique en général que de comprendre comment une relation de coopération avec un partenaire africain se transforme en projet effectivement réalisable. Cette transformation suppose d’articuler dialogue institutionnel, instruments juridiques de coopération internationale, études techniques et économiques, modèle de financement, intervention éventuelle d’entreprises ou d’investisseurs privés et cadre juridique applicable.</p>
       <h2>Du besoin exprimé par le partenaire africain au projet commun</h2>
@@ -342,15 +353,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/youssra-abriti-portrait.webp" alt="Youssra Abriti, chargée de coopération internationale" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Youssra ABRITI</div>
-        <div class="auth-role">Chargée de coopération internationale</div>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->

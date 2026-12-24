@@ -180,7 +180,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -291,6 +291,17 @@ ul{list-style:none;}
     </div>
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
+
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/adama-mary-diarra-portrait.webp" alt="Adama Mary Diarra, Senior Investment Officer, Fonds de Solidarité Africain (FSA)" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Adama Mary DIARRA</div>
+          <div class="auth-role">Senior Investment Officer, Fonds de Solidarité Africain (FSA)</div>
+        </div>
+      </div>
+
       <p>Dans les comités de crédit comme dans les salles de négociation, une phrase revient souvent : « Le dossier est bien garanti. » Elle rassure, mais elle dit rarement l’essentiel. Une garantie bien rédigée ne rend pas un projet viable, et une sûreté régulièrement inscrite ne transforme pas un actif en liquidités. Pour qui investit d’un pays à l’autre de l’espace OHADA, la vraie question est donc double. Que sécurisent concrètement les garanties et les montages de financement ? Et que laissent-ils, par construction, hors de leur champ ?</p>
       <h2>Un socle juridique unifié, un atout trop souvent sous-estimé</h2>
       <p>Rappelons d’abord ce qui fonctionne. L’Acte uniforme portant organisation des sûretés, révisé le 15 décembre 2010, offre aux créanciers un régime identique de Dakar à Kinshasa, en passant par Bamako et Douala. Pour un investisseur transfrontalier, c’est un avantage considérable : la même sûreté, constituée selon les mêmes règles, produit les mêmes effets dans tous les États parties.</p>
@@ -399,15 +410,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/adama-mary-diarra-portrait.webp" alt="Adama Mary Diarra, Senior Investment Officer, Fonds de Solidarité Africain (FSA)" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Adama Mary DIARRA</div>
-        <div class="auth-role">Senior Investment Officer, Fonds de Solidarité Africain (FSA)</div>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->

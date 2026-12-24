@@ -193,7 +193,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -304,6 +304,22 @@ ul{list-style:none;}
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
 
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/meryem-aanaiber-portrait.webp" alt="Dr Meryem Aanaiber, docteure en droit privé, spécialiste du droit des entreprises en difficulté" class="auth-photo" width="456" height="563" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Dr Meryem AANAIBER</div>
+          <div class="auth-role">Docteure en droit privé – Spécialiste du droit des entreprises en difficulté</div>
+        </div>
+        <div class="auth-bio">
+          <p>Enseignante-chercheuse, Laboratoire Droit, Philosophie et Société, FSJP Fès – Université Sidi Mohamed Ben Abdellah</p>
+          <p>Professeure permanente en droit, ESTEM</p>
+          <p>Chroniqueuse</p>
+        </div>
+      </div>
+
+
       <p class="chapeau">Le Maroc prépare les élections des délégués des salariés de 2027. On va beaucoup parler de démocratie sociale, de dialogue dans l’entreprise et de représentativité syndicale. Mais une question reste dans l’ombre : que deviennent ces délégués, et les salariés qu’ils représentent, le jour où l’entreprise tombe en procédure collective ? La réponse est simple et elle dérange : le droit marocain les laisse presque à la porte.</p>
 
       <p>Le 11 novembre dernier, le ministre de l’Emploi a lancé le recensement des entreprises soumises au Code du travail en vue du scrutin de 2027. Les mandats actuels arrivent à échéance en juin prochain. Des milliers d’entreprises vont organiser des élections, des listes vont se former, des campagnes vont s’ouvrir dans les ateliers et les bureaux. C’est le bon moment pour poser une question que personne ne pose : à quoi sert un délégué élu quand l’entreprise n’est plus dirigée par son patron, mais par un tribunal et un syndic ?</p>
@@ -361,20 +377,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/meryem-aanaiber-portrait.webp" alt="Dr Meryem Aanaiber, docteure en droit privé, spécialiste du droit des entreprises en difficulté" class="auth-photo" width="456" height="563" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Dr Meryem AANAIBER</div>
-        <div class="auth-role">Docteure en droit privé – Spécialiste du droit des entreprises en difficulté</div>
-      </div>
-      <div class="auth-bio">
-        <p>Enseignante-chercheuse, Laboratoire Droit, Philosophie et Société, FSJP Fès – Université Sidi Mohamed Ben Abdellah</p>
-        <p>Professeure permanente en droit, ESTEM</p>
-        <p>Chroniqueuse</p>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->

@@ -192,7 +192,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -305,6 +305,17 @@ ul{list-style:none;}
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
 
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/amine-lahlou.jpg" alt="Me Amine Lahlou, Avocat au Barreau de Casablanca, droit du sport et arbitrage international" class="auth-photo" width="510" height="630"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Me Amine Lahlou</div>
+          <div class="auth-role">Avocat au Barreau de Casablanca, droit du sport et arbitrage international</div>
+        </div>
+      </div>
+
+
       <p class="chapeau">La transformation des clubs sportifs en sociétés n’est pas une réforme nouvelle. La loi n° 30-09 relative à l’éducation physique et aux sports prévoit depuis 2010 la création d’une société sportive lorsque certaines conditions sont remplies.</p>
       <p>Ce qui a longtemps bloqué cette transformation n’était pas seulement une question sportive ou organisationnelle. C’était aussi le coût fiscal de l’apport des actifs de l’association à la société. La loi de finances pour 2026 introduit un régime fiscal destiné à faciliter cette opération.</p>
       <h2 id="sec1">Une obligation encadrée par la loi 30-09</h2>
@@ -357,16 +368,6 @@ ul{list-style:none;}
       <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://neybras-magazine.com/article-tribune-lahlou-societes-sportives-loi-finances-2026" target="_blank" rel="noopener" class="sh-a sh-li"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
       <a href="https://twitter.com/intent/tweet?url=https://neybras-magazine.com/article-tribune-lahlou-societes-sportives-loi-finances-2026&text=Le+verrou+n%E2%80%99%C3%A9tait+pas+sportif" target="_blank" rel="noopener" class="sh-a sh-tw"><i class="fab fa-x-twitter"></i> Twitter</a>
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
-    </div>
-
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/amine-lahlou.jpg" alt="Me Amine Lahlou, Avocat au Barreau de Casablanca, droit du sport et arbitrage international" class="auth-photo" width="510" height="630"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Me Amine Lahlou</div>
-        <div class="auth-role">Avocat au Barreau de Casablanca, droit du sport et arbitrage international</div>
-      </div>
     </div>
 
   </article>
