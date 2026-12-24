@@ -193,12 +193,16 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:28px 32px;background:var(--blanc);border:1px solid var(--brd);border-top:2px solid var(--bn);display:grid;grid-template-columns:78px 1fr;gap:22px;align-items:start;}
-.auth-photo{width:78px;height:78px;border-radius:50%;object-fit:cover;border:2px solid var(--or-bd);flex-shrink:0;background:var(--bn);}
-.auth-label{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gris4);margin-bottom:5px;}
-.auth-name{font-family:var(--pd);font-size:18px;font-weight:700;color:var(--bn);margin-bottom:3px;}
-.auth-role{font-size:11.5px;color:var(--gris4);margin-bottom:12px;}
-.auth-bio{font-family:var(--cg);font-size:16.5px;color:var(--gris3);line-height:1.7;}
+.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
+.author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
+.auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
+.auth-name{font-family:var(--pd);font-size:21px;font-weight:700;color:#fff;margin-bottom:4px;}
+.auth-role{font-family:var(--it);font-size:12px;font-weight:600;color:var(--or-lt);margin-bottom:0;}
+.author-box .auth-bio{grid-column:2;grid-row:2;padding:0 30px 26px;font-family:var(--cg);font-size:16.5px;line-height:1.7;color:rgba(255,255,255,.82);}
+.author-box .auth-bio p{color:inherit;font-size:inherit;line-height:inherit;margin-bottom:0;}
+.author-box .auth-bio p+p{margin-top:10px;}
+@media(max-width:560px){.author-box{grid-template-columns:1fr;grid-template-rows:auto;background:var(--bn);}.auth-photo{grid-row:auto;height:260px;aspect-ratio:auto;border-bottom:2px solid var(--or);}.author-box>div:not(.auth-bio){grid-column:1;grid-row:auto;padding:22px 22px 0;}.author-box>div:not(.auth-bio):last-child{padding-bottom:22px;}.author-box .auth-bio{grid-column:1;grid-row:auto;padding:12px 22px 22px;}}
 .share-float{position:fixed;left:clamp(8px,2vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:100;}
 @media(max-width:1100px){.share-float{display:none;}}
 .sf-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--brd);display:flex;align-items:center;justify-content:center;color:var(--gris4);font-size:11px;transition:var(--tr);background:var(--blanc);}
@@ -462,7 +466,7 @@ ul{list-style:none;}
 
     <!-- BOÎTE AUTEUR -->
     <div class="author-box">
-      <img src="images/franck-prime-president-algo-groupe.webp" alt="Franck PRIME, Président d’ALGO GROUPE" class="auth-photo" width="160" height="160" loading="lazy"/>
+      <img src="images/franck-prime-portrait.webp" alt="Franck PRIME, Président d’ALGO GROUPE" class="auth-photo" width="271" height="335" loading="lazy"/>
       <div>
         <div class="auth-label">À propos de l'auteur</div>
         <div class="auth-name">Franck PRIME</div>
