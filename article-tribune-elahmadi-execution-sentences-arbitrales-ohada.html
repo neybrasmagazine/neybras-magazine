@@ -180,7 +180,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -291,6 +291,17 @@ ul{list-style:none;}
     </div>
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
+
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/soufiane-elahmadi-portrait.webp" alt="Soufiane Elahmadi, arbitre inscrit sur la liste des arbitres auprès du ministère de la Justice (Maroc), YSIAC Council Member – EMEA" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Soufiane ELAHMADI</div>
+          <div class="auth-role">Arbitre inscrit sur la liste des arbitres auprès du ministère de la Justice (Maroc), YSIAC Council Member – EMEA</div>
+        </div>
+      </div>
+
       <p>Une sentence arbitrale n’a de valeur pour une entreprise que si elle se traduit par un paiement, une livraison ou la reprise d’un chantier. Or c’est souvent au moment où la procédure s’achève que les difficultés commencent. La partie condamnée ne s’exécute pas, et le créancier doit aller chercher des actifs, parfois dans un autre pays que celui du siège de l’arbitrage.</p>
       <p>L’espace OHADA a fait de cette question un enjeu central de sa réforme de 2017. Encore faut-il que les opérateurs économiques, et les praticiens qui les conseillent, en connaissent précisément les ressorts.</p>
       <h2>Deux voies, deux logiques d’exécution</h2>
@@ -345,15 +356,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/soufiane-elahmadi-portrait.webp" alt="Soufiane Elahmadi, arbitre inscrit sur la liste des arbitres auprès du ministère de la Justice (Maroc), YSIAC Council Member – EMEA" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Soufiane ELAHMADI</div>
-        <div class="auth-role">Arbitre inscrit sur la liste des arbitres auprès du ministère de la Justice (Maroc), YSIAC Council Member – EMEA</div>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->

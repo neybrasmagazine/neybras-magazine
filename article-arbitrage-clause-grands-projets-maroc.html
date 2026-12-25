@@ -194,7 +194,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -310,6 +310,17 @@ ul{list-style:none;}
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
 
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/driss-el-harti-portrait.webp" alt="Me Driss El Harti, Avocat au Barreau de Tanger, spécialiste en arbitrage international" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Me Driss El Harti</div>
+          <div class="auth-role">Avocat au Barreau de Tanger, spécialiste en arbitrage international</div>
+        </div>
+      </div>
+
+
       <p class="chapeau">À l’horizon 2030, le Maroc engage plusieurs milliards de dirhams dans des projets d’infrastructure appelés à durer quinze à vingt ans. Stades, transports, hébergements, équipements associés : ces montages réunissent entreprises de construction, concessionnaires, prêteurs internationaux et collectivités territoriales.</p>
       <p>Dans ces contrats, la clause de règlement des différends est souvent rédigée en dernier. Elle est pourtant celle qui déterminera, des années plus tard, devant qui un litige sera tranché, selon quelles règles et si la décision obtenue pourra être exécutée là où se trouvent les actifs.</p>
       <h2 id="sec1">Un risque à intégrer dès la structuration</h2>
@@ -354,16 +365,6 @@ ul{list-style:none;}
       <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://neybras-magazine.com/article-arbitrage-clause-grands-projets-maroc" target="_blank" rel="noopener" class="sh-a sh-li"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
       <a href="https://twitter.com/intent/tweet?url=https://neybras-magazine.com/article-arbitrage-clause-grands-projets-maroc&text=Arbitrer+avant+de+construire" target="_blank" rel="noopener" class="sh-a sh-tw"><i class="fab fa-x-twitter"></i> Twitter</a>
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
-    </div>
-
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/driss-el-harti-portrait.webp" alt="Me Driss El Harti, Avocat au Barreau de Tanger, spécialiste en arbitrage international" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Me Driss El Harti</div>
-        <div class="auth-role">Avocat au Barreau de Tanger, spécialiste en arbitrage international</div>
-      </div>
     </div>
 
   </article>

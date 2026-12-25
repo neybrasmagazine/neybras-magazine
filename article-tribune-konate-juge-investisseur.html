@@ -180,7 +180,7 @@ ul{list-style:none;}
 .sh-tw{background:#0f1419;color:#fff;}
 .sh-cp{background:transparent;color:var(--gris3);border:1px solid var(--brd);cursor:pointer;}
 .sh-cp:hover{border-color:var(--or);color:var(--or);}
-.author-box{margin:40px 0;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
+.author-box{margin:0 0 44px;padding:0;background:linear-gradient(var(--or),var(--or)) 186px 0/2px 100% no-repeat var(--bn);color:#fff;border-top:3px solid var(--or);display:grid;grid-template-columns:186px 1fr;grid-template-rows:1fr auto;align-items:stretch;overflow:hidden;}
 .auth-photo{grid-column:1;grid-row:1/-1;align-self:start;width:100%;height:auto;aspect-ratio:510/630;object-fit:cover;object-position:center top;background:var(--bn);}
 .author-box>div:not(.auth-bio){grid-column:2;grid-row:1;align-self:center;padding:26px 30px;}
 .auth-label{font-family:var(--it);font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px;}
@@ -291,6 +291,17 @@ ul{list-style:none;}
     </div>
     <div class="art-text" itemprop="articleBody">
       <!-- TEXTE SIGNÉ — ne pas modifier sans validation écrite de l'auteur. Voir CLAUDE.md § 15. -->
+
+      <!-- BOÎTE AUTEUR -->
+      <div class="author-box">
+        <img src="images/mamadou-ismaila-konate-portrait.webp" alt="Me Mamadou Ismaïla Konaté, avocat aux barreaux du Mali et de Paris, arbitre international" class="auth-photo" width="510" height="630" loading="lazy"/>
+        <div>
+          <div class="auth-label">À propos de l'auteur</div>
+          <div class="auth-name">Me Mamadou Ismaïla KONATÉ</div>
+          <div class="auth-role">Avocat aux barreaux du Mali et de Paris, arbitre international, ancien garde des Sceaux, ministre de la Justice de la République du Mali</div>
+        </div>
+      </div>
+
       <p>Un contrat peut être précis sur le prix, les livraisons et les pénalités, tout en demeurant fragile sur l’essentiel : que se passera-t-il si l’une des parties refuse de l’exécuter ? Devant quel juge faudra-t-il agir ? Dans quelle langue, avec quelles preuves et à quel coût ? Où se trouvent les biens sur lesquels une décision pourra produire un effet ? Ces questions engagent la valeur économique du contrat autant que ses stipulations commerciales.</p>
       <p>L’investisseur cherche une rentabilité. Il doit aussi pouvoir apprécier le risque de ne pas obtenir ce qui lui est dû. La justice entre ainsi dans le calcul de l’investissement : par sa prévisibilité, par le traitement de l’urgence, par la possibilité de convertir un droit reconnu en résultat effectif. L’incertitude judiciaire se finance, même lorsqu’aucune ligne du budget ne la désigne.</p>
       <h2>Lire la carte juridique de l’opération</h2>
@@ -334,15 +345,6 @@ ul{list-style:none;}
       <button class="sh-a sh-cp" id="copyLink"><i class="fas fa-link"></i> Copier le lien</button>
     </div>
 
-    <!-- BOÎTE AUTEUR -->
-    <div class="author-box">
-      <img src="images/mamadou-ismaila-konate-portrait.webp" alt="Me Mamadou Ismaïla Konaté, avocat aux barreaux du Mali et de Paris, arbitre international" class="auth-photo" width="510" height="630" loading="lazy"/>
-      <div>
-        <div class="auth-label">À propos de l'auteur</div>
-        <div class="auth-name">Me Mamadou Ismaïla KONATÉ</div>
-        <div class="auth-role">Avocat aux barreaux du Mali et de Paris, arbitre international, ancien garde des Sceaux, ministre de la Justice de la République du Mali</div>
-      </div>
-    </div>
   </article>
 
   <!-- ── SIDEBAR ── -->
