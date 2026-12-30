@@ -294,13 +294,40 @@ Règle valable pour tous les contributeurs, tribune ou entretien :
    meta description, canonical, og:title, og:description, og:image,
    og:image:alt. og:image : 1200×630 si la source le permet ; sinon, la plus
    grande taille disponible au ratio le plus proche de 1,91:1, sans jamais
-   agrandir (minimum 1080 px de large).
+   agrandir (minimum 1080 px de large). Exception : tribunes et entretiens
+   signés, voir § 7 bis (carte de partage propre à l'auteur).
 5. Ajouter la publication partout où les publications de ce type
    apparaissent : page(s) de rubrique, accueil si pertinent, archives,
    pages /interviews, /tribunes ou /analyses, articles liés, sitemap.
 6. Si elle devient « À la Une » d'une rubrique, l'ancienne publication
    « À la Une » redescend dans « Dernières analyses ».
 7. Vérifier qu'aucune autre page n'est modifiée au-delà du nécessaire.
+
+## 7 bis. Carte de partage d'une tribune ou d'un entretien
+
+Chaque tribune et chaque entretien signé a sa propre miniature de partage
+(LinkedIn, Facebook, WhatsApp, X). Jamais la couverture du magazine, jamais
+une image générique ou le logo par défaut.
+
+- Image 1200 × 627 px, JPEG, moins de 5 Mo, générée par
+  scripts/og-cards/generer-cartes.js : fond bleu nuit en dégradé, logo
+  Neybras Magazine en haut, badge doré « TRIBUNE » ou « ENTRETIEN », photo de
+  l'auteur d'un côté, prénom, NOM EN MAJUSCULES et fonction en capitales dorées
+  de l'autre. Ni chapô ni citation : le texte doit rester lisible en vignette.
+- Portrait jamais retouché ni agrandi : recadrage seul, sans couper la tête.
+  Une source de moins de 420 px de large est affichée à sa taille naturelle.
+- Fonction reprise mot pour mot de la boîte auteur de la page (.auth-role),
+  sauf champ « fonction » explicite dans cartes.json. Rien d'inventé.
+- Procédure : ajouter une entrée à scripts/og-cards/cartes.json (page, type,
+  prenom, nom, photo), puis lancer node scripts/og-cards/generer-cartes.js <page>.
+  Le script écrit images/og-<slug>-<empreinte>.jpg (l'empreinte change avec le
+  contenu : nom unique, pas de cache périmé) et remplace dans le <head> toutes les
+  balises og:image*, twitter:card et twitter:image* par le jeu complet (URL
+  absolue https, width, height, alt, summary_large_image). Il ne touche jamais
+  au corps de la page (§ 15).
+- Auteur sans photo ou sans fonction : pas de carte, le signaler. Ne jamais
+  mettre la couverture à la place.
+- Prérequis : sharp (dossier temporaire, NODE_PATH) et Microsoft Edge.
 
 ## 8. Procédure pour une publication supprimée ou renommée
 
