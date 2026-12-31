@@ -631,6 +631,49 @@ document.querySelectorAll('.btn-nl').forEach(btn=>{
   });
 });
 </script>
+<!-- VOEUX 2027 : affiche d'ouverture, jusqu'au 31 janvier 2027. Pendant cette
+     periode elle remplace le pop-up du magazine (une seule sollicitation). -->
+<div id="voeux-popup" class="u-pop" role="dialog" aria-modal="true" aria-label="Meilleurs vœux 2027" hidden>
+  <div class="u-voeux__boite">
+    <button type="button" id="voeux-popup-x" class="u-pop__x u-voeux__x" aria-label="Fermer">&times;</button>
+    <img class="u-voeux__img" src="images/voeux-2027.webp" alt="Meilleurs vœux pour une année 2027 : l'équipe de Neybras Magazine, « Le droit et la finance qui éclairent les décisions »" width="1145" height="1374" decoding="async"/>
+  </div>
+</div>
+<script>
+(function(){
+  var boite = document.getElementById("voeux-popup");
+  if (!boite) return;
+  var CLE = "nbr_voeux_2027";
+  var FIN = Date.parse("2027-02-01T00:00:00+01:00");
+  var dernierFocus = null;
+  if (Date.now() >= FIN) return;
+  try { if (localStorage.getItem(CLE) === "1") return; } catch (e) {}
+
+  function ferme(){
+    boite.hidden = true;
+    try { localStorage.setItem(CLE, "1"); } catch (e) {}
+    if (dernierFocus && dernierFocus.focus) dernierFocus.focus();
+    document.removeEventListener("keydown", auClavier);
+  }
+  function auClavier(e){ if (e.key === "Escape") ferme(); }
+  function attendreConsentement(){
+    var obs = new MutationObserver(function(){
+      if (!document.getElementById("nbr-consent")) { obs.disconnect(); setTimeout(ouvre, 800); }
+    });
+    obs.observe(document.body, { childList: true });
+  }
+  function ouvre(){
+    if (document.getElementById("nbr-consent")) { attendreConsentement(); return; }
+    dernierFocus = document.activeElement;
+    boite.hidden = false;
+    document.addEventListener("keydown", auClavier);
+    document.getElementById("voeux-popup-x").focus();
+  }
+  document.getElementById("voeux-popup-x").addEventListener("click", ferme);
+  boite.addEventListener("click", function(e){ if (e.target === boite) ferme(); });
+  setTimeout(ouvre, 800);
+})();
+</script>
 <!-- POPUP NEWSLETTER -->
 <!-- Pop-up : le magazine, pas la newsletter. Une seule sollicitation,
      et elle mene au formulaire de demande, jamais a un telechargement. -->
@@ -686,7 +729,9 @@ document.querySelectorAll('.btn-nl').forEach(btn=>{
 
   var deja = false;
   try { deja = localStorage.getItem(CLE) === "1"; } catch (e) {}
-  if (!deja) setTimeout(ouvre, 5000);
+  /* Jusqu'au 31 janvier 2027, l'affiche de vœux prend la place de ce pop-up. */
+  var voeux = Date.now() < Date.parse("2027-02-01T00:00:00+01:00");
+  if (!deja && !voeux) setTimeout(ouvre, 5000);
 })();
 </script>
 <script>

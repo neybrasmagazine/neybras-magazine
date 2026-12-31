@@ -253,6 +253,12 @@
   cursor: pointer;
 }
 .u-pop__x:hover { color: var(--nbr-nuit); }
+/* Affiche de vœux : l'image donne sa taille à la boîte, sans bandes ni déformation,
+   jamais agrandie au-delà de sa taille source. */
+.u-voeux__boite { position: relative; max-width: min(92vw, 560px); box-shadow: 0 24px 80px rgba(0, 0, 0, .30); }
+.u-voeux__img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 2 * var(--e-4)); }
+.u-voeux__x { top: .5rem; right: .5rem; background: var(--nbr-nuit); color: var(--nbr-blanc); }
+.u-voeux__x:hover { color: var(--nbr-blanc); }
 .u-pop__x:focus-visible, .u-pop a:focus-visible { outline: var(--focus); outline-offset: var(--focus-decalage); }
 .u-pop__cover { flex: 0 0 auto; display: block; width: 150px; height: auto; box-shadow: 0 12px 30px rgba(10, 48, 68, .28); }
 .u-pop__corps { min-width: 0; }
